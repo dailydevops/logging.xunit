@@ -24,7 +24,7 @@
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageVersion Include="NetEvolve.Arguments" Version="4.0.0" />
-    <PackageVersion Include="NetEvolve.Logging.Abstractions" Version="2.0.575" />
+    <PackageVersion Include="NetEvolve.Logging.Abstractions" Version="2.0.629" />
     <PackageVersion Include="TUnit.Mocks" Version="1.90.6" />
     <PackageVersion Include="Verify.ParametersHashing" Version="1.0.0" />
     <PackageVersion Include="Verify.XunitV3" Version="31.28.0" />
