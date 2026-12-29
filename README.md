@@ -15,3 +15,9 @@ A powerful logging implementation for [xUnit.net](https://xunit.net/) that enabl
 - ✅ **`TimeProvider` support** - Testable time-based logging scenarios
 - ✅ **xUnit v3 compatibility** - Works with both `ITestOutputHelper` and `IMessageSink`
 - ✅ **Generic logger support** - Strongly-typed loggers with `XUnitLogger<T>`
+
+---
+
+> [!NOTE]
+> **Made with ❤️ by the NetEvolve Team**
+> Visit us at [https://daily-devops.net](https://daily-devops.net) for more information about our services and solutions.
