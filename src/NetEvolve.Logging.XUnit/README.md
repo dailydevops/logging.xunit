@@ -398,3 +398,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 - [GitHub Repository](https://github.com/dailydevops/logging.xunit)
 - [xUnit.net Documentation](https://xunit.net/)
 - [Microsoft.Extensions.Logging Documentation](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging)
+
+---
+
+> [!NOTE]
+> **Made with ❤️ by the NetEvolve Team**
+> Visit us at [https://daily-devops.net](https://daily-devops.net) for more information about our services and solutions.
