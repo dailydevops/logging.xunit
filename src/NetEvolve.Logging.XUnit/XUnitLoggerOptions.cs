@@ -61,9 +61,7 @@ public class XUnitLoggerOptions : IXUnitLoggerOptions
     private string? _timestampFormat;
 
     /// <inheritdoc cref="IXUnitLoggerOptions.TimestampFormat"/>
-#if NET7_0_OR_GREATER
     [System.Diagnostics.CodeAnalysis.StringSyntax(System.Diagnostics.CodeAnalysis.StringSyntaxAttribute.DateTimeFormat)]
-#endif
     public string TimestampFormat
     {
         get
